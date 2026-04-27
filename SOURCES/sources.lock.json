@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libXfixes-6.0.1.tar.xz",
+      "gost12": "c3961e9dfa64c99095ec52ac68e76ae3599b7f9930d08096371d1ab872961f1f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libXfixes-6.0.1.tar.xz",
+      "remote_url": "http://ftp.x.org/pub/individual/lib/libXfixes-6.0.1.tar.xz",
+      "sha256": "b695f93cd2499421ab02d22744458e650ccc88c1d4c8130d60200213abc02d58",
+      "size": 265636,
+      "token": "http://ftp.x.org/pub/individual/lib/libXfixes-6.0.1.tar.xz",
+      "wanted": "libXfixes-6.0.1.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libXfixes",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "6.0.1-1",
+    "name": "libXfixes",
+    "release": "1",
+    "version": "6.0.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libXfixes.spec",
+    "gost12": "63d4bc787a4c214930ee5ae3958982e274f18de42fb15552e49067dfedd7e4a5",
+    "preprocessed_sha256": "365b56a2fd7614ca047109c4d48407ac2a71c49ffa3e1da5e6d5fe2d6ad13fee",
+    "sha256": "3e794b5ce32d3ebe0d535217fd440c259845eef5fe1afa623cf7a662bfa21efd"
+  }
+}

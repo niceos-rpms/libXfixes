@@ -1,0 +1,106 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxfixes:libxfixes:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libXext-devel",
+      "proto",
+      "util-macros"
+    ],
+    "Provides": [
+      "pkgconfig(xfixes)"
+    ],
+    "Requires": [
+      "libX11",
+      "libXext",
+      "libXext-devel",
+      "libXfixes = 6.0.1-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXfixes@6.0.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "76ce9dc23c7f2a87b44f7f6ebab6e1c117bacd45d00b0b4ff6cc4b982eb87c0f",
+  "metadata_format": 2,
+  "package_dir": "libXfixes",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXfixes.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXfixes-6.0.1.tar.xz",
+        "gost12": "c3961e9dfa64c99095ec52ac68e76ae3599b7f9930d08096371d1ab872961f1f",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXfixes-6.0.1.tar.xz",
+        "remote_url": "http://ftp.x.org/pub/individual/lib/libXfixes-6.0.1.tar.xz",
+        "sha256": "b695f93cd2499421ab02d22744458e650ccc88c1d4c8130d60200213abc02d58",
+        "size": 265636,
+        "token": "http://ftp.x.org/pub/individual/lib/libXfixes-6.0.1.tar.xz",
+        "wanted": "libXfixes-6.0.1.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "6.0.1-1",
+    "gost12": "63d4bc787a4c214930ee5ae3958982e274f18de42fb15552e49067dfedd7e4a5",
+    "license": "MIT",
+    "name_tag": "libXfixes",
+    "preprocessed_sha256": "365b56a2fd7614ca047109c4d48407ac2a71c49ffa3e1da5e6d5fe2d6ad13fee",
+    "release": "1",
+    "sha256": "3e794b5ce32d3ebe0d535217fd440c259845eef5fe1afa623cf7a662bfa21efd",
+    "summary": "The Xfixes library provides an interface to the X11 extension for fixing screen regions",
+    "url": "http://www.x.org",
+    "version": "6.0.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.x.org",
+      "www.x.org"
+    ]
+  }
+}
